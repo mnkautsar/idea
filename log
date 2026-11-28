@@ -1,0 +1,31 @@
+* [33m383e4b7[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m menghapus body coba 1 dan coba 2, kemudian menambahkan body coba remote
+*   [33m92defde[m merging antara cabang 1 dan cabang 2
+[32m|[m[33m\[m  
+[32m|[m * [33mccb0747[m menambahkan satu baris text Coba 1
+* [33m|[m [33md221217[m menambahkan isi dari HTML, mengganti title, dan menambahkan isi coba 2
+[33m|[m[33m/[m  
+ [33m\[m 
+  * [33m4ebdde1[m Belajar dasar git. Menambahkan file coba_git_1.html
+*   [33m8369759[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Merge pull request #3 from mnkautsar/detail-business-kation-design-rizka
+[34m|[m[35m\[m  
+[34m|[m *   [33m7548fe1[m Merge branch 'main' into detail-business-kation-design-rizka
+[34m|[m [36m|[m[34m\[m  
+[34m|[m [36m|[m[34m/[m  
+[34m|[m[34m/[m[36m|[m   
+* [36m|[m   [33m302038f[m Merge pull request #2 from mnkautsar/detail-business-kation-design-fath
+[1;32m|[m[1;33m\[m [36m\[m  
+[1;32m|[m * [36m|[m [33mb9c3804[m menambahkan metode marketing tiktok ads
+[1;32m|[m * [36m|[m [33m486be53[m menambahkan metode marketing
+[1;32m|[m[1;32m/[m [36m/[m  
+[1;32m|[m * [33m8d153a9[m menambahkan metode marketing
+[1;32m|[m[1;32m/[m  
+* [33m31587c0[m menambahkan metode marketing facebook ads
+*   [33m48ebd64[m Merge pull request #1 from mnkautsar/detail-kation-design
+[1;34m|[m[1;35m\[m  
+[1;34m|[m * [33m95441fc[m menambahkan rencana membangun web company profile
+[1;34m|[m * [33m2d4e081[m membuat file kation-design
+[1;34m|[m[1;34m/[m  
+* [33m9a02713[m hapus basket syar'i dan tambah kation design
+* [33ma4612f3[m Update web-project.txt
+* [33mf54749a[m Create web-project.txt
+* [33me97d99b[m Initial commit
